@@ -8,3 +8,4 @@
 React assumes a basic comprehension of HTML and CSS, as well as JavaScript.
 * [React.js Tutorial](https://reactjs.org/docs/getting-started.html)
 * [Mark Erikson's Compendium of React and Redux](https://github.com/markerikson/react-redux-links)
+* [React documentation](https://reactjs.org/).
