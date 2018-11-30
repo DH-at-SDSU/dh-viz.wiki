@@ -9,3 +9,15 @@ React assumes a basic comprehension of HTML and CSS, as well as JavaScript.
 * [React documentation](https://reactjs.org/)
 * [React.js Tutorial](https://reactjs.org/docs/getting-started.html)
 * [Mark Erikson's Compendium of React and Redux](https://github.com/markerikson/react-redux-links)
+
+# D3.js
+** What is D3.js?
+* D3.js is a JavaScript library on manipulating documents based on data, referencing data visualization. 
+* Uses SVG in order to display graphics that support both interactivity and animation.
+* Offers a great deal of flexibility in customization of displaying of data, but has a fairly sizable learning curve.
+
+## Learning D3.js
+D3.js assumes comprehension of HTML, CSS, JavaScript, and basic knowledge of SVG graphics
+* [Website](https://d3js.org/)
+* [Mike Bostock's Gallery](https://github.com/d3/d3/wiki/Gallery)
+* [API Reference](https://github.com/d3/d3/blob/master/API.md)
