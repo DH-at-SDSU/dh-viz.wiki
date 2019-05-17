@@ -10,14 +10,16 @@ React assumes a basic comprehension of HTML and CSS, as well as JavaScript.
 * [React.js Tutorial](https://reactjs.org/docs/getting-started.html)
 * [Mark Erikson's Compendium of React and Redux](https://github.com/markerikson/react-redux-links)
 
-# D3.js
-## What is D3.js?
-* D3.js is a JavaScript library on manipulating documents based on data, referencing data visualization. 
-* Uses SVG in order to display graphics that support both interactivity and animation.
-* Offers a great deal of flexibility in customization of displaying of data, but has a fairly sizable learning curve.
-
-## Learning D3.js
-D3.js assumes comprehension of HTML, CSS, JavaScript, and basic knowledge of SVG graphics
-* [Website](https://d3js.org/)
-* [Mike Bostock's Gallery](https://github.com/d3/d3/wiki/Gallery)
-* [API Reference](https://github.com/d3/d3/blob/master/API.md)
+# AWS
+## What is AWS?
+> AWS is a subsidiary of Amazon that provides on-demand cloud computing platforms to individuals, companies and governments, on a metered pay-as-you-go basis. In aggregate, these cloud computing web services provide a set of primitive, abstract technical infrastructure and distributed computing building blocks and tools. - Wikipedia
+* AWS provides a wide variety of cloud services that this app employs to have a convenient way in order to perform services such as hosting, content storage, database querying, and authentication.
+* AWS is wholly managed through the AWS Console, which serves as a central hub across all services across a variety of regions around the world; in this project all services are under AWS's us-west-2 primary server, or the Oregon area.
+* In particular, the AWS services we will be touching on are:
+   * [Amplify](https://aws-amplify.github.io/)
+   * [Cognito](https://aws.amazon.com/cognito/)
+   * [DynamoDB](https://aws.amazon.com/dynamodb/)
+   * [Lambda](https://aws.amazon.com/lambda/)
+   * [API Gateway](https://aws.amazon.com/api-gateway/)
+      * It is important to note certain AWS services may use other services not listed here, since certain AWS services 
+        are vehicles for abstractions for other services.
